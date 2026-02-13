@@ -1,0 +1,37 @@
+{% extends 'homeownerbase.html' %}
+{% load static %}
+{% block homeowner %}
+
+<h1>Home Profile</h1>
+<div class="row" style="background: linear-gradient(to right, #8e2de2, #4a00e0);">
+
+    <div class="col-sm-4 mx-auto mt-5 mb-3">
+        <div class="card shadow-lg rounded-5">
+            <div class="card-header rounded-5 mb-3 text-center" style="height: 100px; border-bottom: 1px solid red; background-color: #024282;">
+                {% if homeowner.picture %}
+                <img src="{{homeowner.picture.url}}" alt="" height="100px" width="100px" class=" rounded-circle" style="margin-top: -70px; border: 3px solid #f45b00;">
+                {% else %}
+                <img src="" alt="" height="100px" width="100px" class="border rounded-circle">
+                {% endif %}
+            </div>
+            <div class="card-body">
+                <h4> {{homeowner.name}} </h4>
+                <p>
+                    Contact no: {{homeowner.contactno}}
+                    <br>
+                    Email Address: {{homeowner.email}}
+                    <br>
+                    Address: {{homeowner.address}}
+                    <br>
+                    Bio: {{homeowner.bio}}
+
+                </p>
+            </div>
+            <div class="card-footer text-center mb-3">
+                <a href="{% url 'homeowneredit' %}" class="btn btn-warning rounded-3 shadow fw-bold w-50 py-2">Update Profile</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

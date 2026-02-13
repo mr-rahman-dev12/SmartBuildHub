@@ -1,0 +1,336 @@
+body {
+    cursor: crosshair;
+}
+
+#lst li a {
+    text-decoration: none;
+    color: white;
+}
+
+#lst li a:hover {
+    color: chocolate;
+    margin-left: 5px;
+}
+
+#lst1 li a {
+    text-decoration: none;
+    color: white;
+}
+
+#lst1 li a:hover {
+    color: chocolate;
+    margin-left: 5px;
+}
+
+#lst2 li {
+    list-style-type: none;
+    display: inline;
+    margin-left: 25px;
+    margin-right: 10px;
+}
+
+#lst2 li a {
+    text-decoration: none;
+    color: white;
+}
+
+#lst2 li a:hover {
+    color: chocolate;
+}
+
+.lst3:hover {
+    border-bottom: 1px solid #f45b00;
+}
+
+
+/* top banner */
+#banner {
+    background-color: #111425;
+}
+
+.btn1 {
+    cursor: pointer;
+    background-color: #f45b00;
+}
+
+.btn1:hover {
+    background-color: #111425;
+    border: 3px solid #f45b00;
+    margin-left: 20px;
+}
+
+.btn2 {
+    cursor: pointer;
+    background-color: #111425;
+
+}
+
+.btn2:hover {
+    background-color: #f45b00;
+}
+
+#sh1 {
+    transition: 0.6s ease;
+    border-radius: 15px;
+}
+
+#sh1:hover {
+    border: 1px solid chocolate;
+    box-shadow: 0px 0px 15px chocolate;
+
+}
+
+/* ========card1======== */
+
+.card1 {
+    transition: 0.5s ease;
+}
+
+.card1:hover {
+    transform: translateY(-40px);
+}
+
+/* ======card2======= */
+
+#card2 {
+    transition: 0.5s ease;
+}
+
+#card2:hover {
+    transform: translateY(-30px);
+}
+
+.t1:hover {
+    color: coral;
+}
+
+
+/* ====card3==== */
+.card3 div {
+    overflow: hidden;
+    border-radius: 5px 5px 0 0;
+}
+
+.card3 div img {
+    transition: 0.5s ease;
+}
+
+.card3:hover img {
+    transform: scale(1.2);
+}
+
+
+#bg1 {
+    background-image: url('../img/bg.png') !important;
+    background-size: auto;
+    background-repeat: no-repeat;
+    height: 100vh;
+
+
+
+}
+
+#bg1 .col-sm-12 {
+
+    backdrop-filter: blur(5px);
+}
+
+.res {
+    background-color: #111425;
+}
+
+
+
+
+
+/* ====about page strt====== */
+:root {
+    --primary-color: #f45b00;
+    --secondary-color: #2c3e50;
+    --light-color: #f8f9fa;
+    --dark-color: #343a40;
+    --text-color: #333;
+    --text-light: #7f8c8d;
+}
+
+
+
+
+.about-hero {
+    padding: 5rem 0;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.about-hero h1 {
+    font-weight: 700;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+.about-hero p.lead {
+    color: var(--text-light);
+    font-size: 1.25rem;
+}
+
+.about-hero img {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.about-hero img:hover {
+    transform: translateY(-25px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Section Styling */
+.section-title {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+    color: var(--secondary-color);
+}
+
+.title-underline {
+    height: 3px;
+    width: 80px;
+    background: var(--primary-color);
+    margin: 0 auto 1rem;
+}
+
+/* Card Styles */
+.feature-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    height: 100%;
+    margin-bottom: 1.5rem;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-container {
+    height: 200px;
+    overflow: hidden;
+}
+
+.card-img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.feature-card:hover .card-img-container img {
+    transform: scale(1.1);
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card-title {
+    color: var(--secondary-color);
+    margin-bottom: 0.75rem;
+    font-weight: 600;
+}
+
+/* Team Section */
+.team-member {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.team-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 1rem;
+    transition: all 0.3s ease;
+}
+
+.team-member:hover .team-img {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    border-color: #f45b00;
+}
+
+.team-position {
+    color: var(--primary-color);
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+/* Values Section */
+.value-box {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    height: 100%;
+    transition: all 0.3s ease;
+    margin-bottom: 1.5rem;
+}
+
+.value-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    background: var(--primary-color);
+    color: white;
+}
+
+.value-box:hover h3,
+.value-box:hover .value-icon {
+    color: white;
+}
+
+.value-icon {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    transition: all 0.3s ease;
+}
+
+/* Stats Section */
+.stat-item {
+    text-align: center;
+    padding: 1.5rem;
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: 700;
+
+    margin-bottom: 0.5rem;
+}
+
+.stat-label {
+    font-weight: 500;
+
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .about-hero {
+        padding: 3rem 0;
+        text-align: center;
+    }
+
+    .about-hero img {
+        margin-top: 2rem;
+    }
+
+    .section-title {
+        font-size: 1.75rem;
+    }
+}

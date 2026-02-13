@@ -1,0 +1,131 @@
+{% extends 'adminbase.html' %}
+{% block admin %}
+<div class="row">
+    <div class="col-sm-12">
+        <h3>Admin dashboard</h3>
+        <div class="row mt-5">
+            <div class="col-sm-4 ">
+                <div class="card shadow  card1 ">
+                    <div class="card-body">
+
+
+                        <h2> <i class="fa-solid fa-house-user fa-1x "></i>Total Homeowners </h2>
+
+                        <h2 class="text-center py-4"> {{th}}</h2>
+
+
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-4">
+                <div class="card shadow card1 ">
+                    <div class="card-body">
+                        <h2>
+                            <img width="50" height="50" src="https://img.icons8.com/ios-filled/50/worker-male.png"
+                                alt="worker-male" class="" /> Total Contractors
+                        </h2>
+                        <h2 class="text-center py-3">{{tc}}</h2>
+
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-4">
+                <div class="card shadow card1">
+                    <div class="card-body">
+                        <h2>
+                            <i class="fa-solid fa-circle-info fa-1x "></i>
+                            Total Enquiries
+                        </h2>
+                        <h2 class="text-center py-4">{{enqs}}</h2>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-5">
+            <div class="col-sm-4">
+                <div class="card shadow card1 ">
+                    <div class="card-body">
+                        <h2>
+                            <i class="fa-solid fa-diagram-project fa-1x "></i>
+                            Completed Projects
+                        </h2>
+                        <h2 class="text-center py-3">{{tcp}}</h2>
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-4">
+                <div class="card shadow card1">
+                    <div class="card-body">
+                        <h2>
+                            <i class="fa-solid fa-chart-pie fa-1x "></i>
+                            Ongoing Projects
+                        </h2>
+                        <h2 class="text-center py-3">{{trp}}</h2>
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-4">
+                <div class="card shadow card1">
+                    <div class="card-body">
+                        <h2>
+                            <i class="fa-solid fa-users fa-1x "></i>
+                            Total project
+                        </h2>
+                        <h2 class="text-center py-3">{{tp}}</h2>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row mt-5">
+            <div class="col-sm-7">
+                <div class="card shadow border-0 rounded-3 ">
+                    <div class="progress mt-3 " role="progressbar" aria-label="Success example" aria-valuenow="25"
+                        aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar text-bg-success" style="width: 25%; height: 55px;">25%</div>
+                    </div>
+                    <div class="progress " style="margin-top: 80px;" role="progressbar" aria-label="Info example"
+                        aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar text-bg-info" style="width: 50%; height: 55px;">50%</div>
+                    </div>
+                    <div class="progress " style="margin-top: 80px;" role="progressbar" aria-label="Warning example"
+                        aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar text-bg-warning" style="width: 75%; height: 55px;">75%</div>
+                    </div>
+                    <div class="progress" style="margin-top: 80px;" role="progressbar" aria-label="Danger example"
+                        aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar text-bg-danger me-5" style="width: 100%; height: 55px;">100%</div>
+                    </div> <br> <br> <br>
+                </div>
+            </div>
+            <div class="col-sm-4  shadow ms-5">
+                <h3 class="text-center py-3">Report view</h3>
+                <div class="pie-chart " style="margin-left: 100px;"></div>
+
+                <div class="legend">
+                    <div class="legend-item">
+                        <div class="color-box energy"></div> HVAC – 50%
+                    </div>
+                    <div class="legend-item">
+                        <div class="color-box water"></div> Lighting – 30%
+                    </div>
+                    <div class="legend-item">
+                        <div class="color-box temp"></div> Kitchen – 20%
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+</div>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+{% endblock %}

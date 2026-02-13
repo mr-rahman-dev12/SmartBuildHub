@@ -1,0 +1,38 @@
+{% extends 'homeownerbase.html' %}
+{% block homeowner %}
+
+<h1> Edit Profile</h1>
+<form method="post" class="row g-4" enctype="multipart/form-data">
+    {% csrf_token %}
+    <div class="col-sm-6">
+        <label for="na" class="form-label">Name</label>
+        <input type="text" name="name" value="{{homeowner.name}}" id="na" class="form-control">
+    </div>
+     <div class="col-sm-6">
+        <label for="ca" class="form-label">Contact Number</label>
+        <input type="number" name="contactno"  value="{{homeowner.contactno}}" id="ca" class="form-control">
+    </div>
+    <div class="col-sm-6">
+        <label for="em" class="form-label">Email Address</label>
+        <input type="email" name="email"  value="{{homeowner.email}}" id="em" class="form-control" disabled> 
+    </div>
+     <div class="col-sm-6">
+        <label for="pro" class="form-label">Choose Profile Picture </label>
+        <input type="file"  name="profile" id="pro" class="form-control"> 
+    </div>
+<div class="col-sm-12">
+        <label for="add" class="form-label">Enter Full Address </label>
+        <textarea name="address" id="add" class="form-control"> {{homeowner.address}} </textarea> 
+    </div>
+    <div class="col-sm-12">
+        <label for="bio" class="form-label">Bio </label>
+        <textarea name="bio" id="bio" class="form-control"> {{homeowner.bio}} </textarea>
+    </div>
+    <div class="col-sm-12 text-center">
+        <button type="submit" class="btn btn-success">Update</button>
+    </div>
+
+
+</form>
+
+{% endblock %}

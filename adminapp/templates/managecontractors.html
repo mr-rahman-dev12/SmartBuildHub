@@ -1,0 +1,44 @@
+{% extends 'adminbase.html' %}
+{% block admin %}
+<div class="row">
+    <div class="col-sm-12">
+        <h2>Manage Contractor</h2>
+        <table class=" table mt-5">
+            <tr>
+                <th>S.no.</th>
+                <th>Name</th>
+                <th>Contact No</th>
+                <th>Email</th>
+                <th>Address</th>
+
+                <th>Picture</th>
+
+
+                <th>Action</th>
+            </tr>
+            {% for m in mcont %}
+            <tr>
+                <td>{{forloop.counter}}</td>
+                <td>{{m.name}}</td>
+                <td>{{m.contactno}}</td>
+                <td>{{m.email}}</td>
+                <td>{{m.address}}</td>
+
+                <td>
+                    {% if m.picture %}
+                    <img src="{{m.picture.url}}" alt="" height="80px">
+                    {% else %}
+                    No Profile
+                    {% endif %}
+                </td>
+
+
+                <td><a href="" class="btn btn-danger">Delete</a></td>
+            </tr>
+            {% endfor %}
+
+        </table>
+    </div>
+</div>
+
+{% endblock %}

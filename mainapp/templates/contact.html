@@ -1,0 +1,104 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}
+Contact Us
+{% endblock %}
+
+{% block main %}
+
+<div class="row " style="background-color:#111425 ;">
+    <div class="col-sm-10 mx-auto shadow my-5">
+        <h1 class="" style="color:#f45b00 ;">Contact Page</h1>
+        <div class="row">
+            <div class="col-sm-6 text-light">
+                <h1 class="mt-5">Ready to Start Your Project?</h1>
+                <p class="text-secondary text-justify mt-4">Contact us today to discuss your construction needs. Our
+                    team is ready <br> to help bring your vision to
+                    life with our expert services and dedication <br> to excellence.</p>
+               <div class="row mt-3">
+                <div class="col-sm-2 border-1 ms-4 rounded-3" style="background-color:#442c24; width: 60px; height: 60px;">
+                <i class="fa-solid fa-location-dot fa-2x mx-auto mt-3" style="color: #f45b00;"></i>
+                </div>
+                <div class="col-sm-10">
+                    <h6>Our Location</h6>
+                    <p>123 Construction Ave, Building City, 10001</p>
+                </div>
+               </div>
+                <div class="row mt-3">
+                <div class="col-sm-2 border-1 ms-4 rounded-3" style="background-color:#442c24; width: 60px; height: 60px;">
+                <i class="fa-solid fa-phone fa-2x mx-auto mt-3" style="color: #f45b00;"></i>
+                </div>
+                <div class="col-sm-10">
+                    <h6>Call Us</h6>
+                    <p>(555) 123-4567</p>
+                </div>
+               </div>
+                <div class="row mt-3">
+                <div class="col-sm-2 border-1 ms-4 rounded-3" style="background-color:#442c24; width: 60px; height: 60px;">
+                <i class="fa-regular fa-envelope fa-2x mx-auto mt-3" style="color: #f45b00;"></i>
+                </div>
+                <div class="col-sm-10">
+                    <h6>Email Us</h6>
+                    <p>info@constructioncompany.com</p>
+                </div>
+               </div>      
+            </div>
+
+            <div class="col-sm-6">
+                {% if messages %}
+                {% for m in messages %}
+                <div class="alert alert-success alert-dismissible fade show" role="alert">
+                    {{m}}
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </div>
+                {% endfor %}
+                {% endif %}
+
+                <form method="post" class="row form-control border border-1 border-light"
+                    style="background-color:#111425 ;">
+                    {% csrf_token %}
+                    <div class="col-sm-12">
+                        <label for="name">Name</label>
+                        <input type="text" name="name" class="form-control mt-2" id="name" placeholder="Username">
+
+                    </div>
+                    <div class="col-sm-12 mt-2">
+                        <label for="email">Email</label>
+                        <input type="email" name="email" class="form-control mt-2" id="email"
+                            placeholder="Enter your Email">
+
+                    </div>
+                    <div class="col-sm-12 mt-2">
+                        <label for="contactno">Contact No.</label>
+                        <input type="number" name="contactno" class="form-control mt-2" id="contactno"
+                            placeholder="Enter your number">
+
+                    </div>
+                    <div class="col-sm-12 mt-2">
+                        <label for="Subject">Subject</label>
+                        <input type="text" name="subject" class="form-control mt-2" id="subject"
+                            placeholder="Enter your message">
+
+                    </div>
+                    <div class="col-sm-12 mt-2">
+                        <label for="Subject">Message</label> <br>
+                        <textarea id="message" name="message" class="form-control mt-2"></textarea>
+
+                    </div>
+                    <div class="col-sm-12 mt-5">
+                        <button type="submit" class="btn btn-warning my-3 rounded-3"
+                            style="width: 280px; margin-left: 140px;">
+                            Submit Enquiry
+                        </button>
+                    </div>
+                    <br> <br> <br>
+                </form>
+                <br> <br>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+{% endblock %}
